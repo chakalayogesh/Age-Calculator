@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Age Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1><i class="fa-solid fa-cake-candles"></i> Age Calculator</h1>
+
+        <p>Find your exact age instantly</p>
+
+        <div class="input-box">
+
+            <label>Date of Birth</label>
+
+            <input type="date" id="dob">
+
+            <button onclick="calculateAge()">
+                <i class="fa-solid fa-calculator"></i>
+                Calculate Age
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <div class="box">
+                <h2 id="years">0</h2>
+                <span>Years</span>
+            </div>
+
+            <div class="box">
+                <h2 id="months">0</h2>
+                <span>Months</span>
+            </div>
+
+            <div class="box">
+                <h2 id="days">0</h2>
+                <span>Days</span>
+            </div>
+
+        </div>
+
+        <div class="details">
+
+            <div class="detail">
+                <span>Total Days</span>
+                <strong id="totalDays">0</strong>
+            </div>
+
+            <div class="detail">
+                <span>Total Weeks</span>
+                <strong id="totalWeeks">0</strong>
+            </div>
+
+            <div class="detail">
+                <span>Total Months</span>
+                <strong id="totalMonths">0</strong>
+            </div>
+
+            <div class="detail">
+                <span>Next Birthday</span>
+                <strong id="birthday">0 Days</strong>
+            </div>
+
+            <div class="detail">
+                <span>Zodiac Sign</span>
+                <strong id="zodiac">-</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

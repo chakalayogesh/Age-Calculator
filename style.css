@@ -1,0 +1,209 @@
+/* Google Font */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:#0f172a;
+}
+
+/* Animated Background */
+.background{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(-45deg,#2563eb,#7c3aed,#06b6d4,#0ea5e9);
+    background-size:400% 400%;
+    animation:gradient 12s ease infinite;
+    z-index:-2;
+}
+
+.background::before,
+.background::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(80px);
+}
+
+.background::before{
+    width:300px;
+    height:300px;
+    background:#ffffff55;
+    top:10%;
+    left:10%;
+}
+
+.background::after{
+    width:350px;
+    height:350px;
+    background:#00e5ff44;
+    bottom:10%;
+    right:10%;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Container */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Glass Card */
+.card{
+    width:450px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:25px;
+    padding:35px;
+    color:#fff;
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+}
+
+.card h1{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.card p{
+    text-align:center;
+    color:#e2e8f0;
+    margin-bottom:25px;
+}
+
+/* Input */
+.input-box{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-box label{
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.input-box input{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+/* Button */
+button{
+    border:none;
+    border-radius:12px;
+    padding:15px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    color:#fff;
+    background:linear-gradient(90deg,#ff6b6b,#ff9800);
+    transition:.35s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+}
+
+button i{
+    margin-right:8px;
+}
+
+/* Result Cards */
+.result{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:30px;
+}
+
+.box{
+    background:rgba(255,255,255,.15);
+    border-radius:18px;
+    text-align:center;
+    padding:20px 10px;
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-6px);
+    background:rgba(255,255,255,.22);
+}
+
+.box h2{
+    font-size:34px;
+    color:#fff;
+}
+
+.box span{
+    color:#dbeafe;
+    font-size:14px;
+}
+
+/* Details */
+.details{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.detail{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 18px;
+    border-radius:12px;
+    background:rgba(255,255,255,.10);
+}
+
+.detail span{
+    color:#e2e8f0;
+}
+
+.detail strong{
+    color:#fff;
+}
+
+/* Responsive */
+@media(max-width:520px){
+
+.card{
+    width:100%;
+    padding:25px;
+}
+
+.result{
+    grid-template-columns:1fr;
+}
+
+.card h1{
+    font-size:26px;
+}
+
+button{
+    font-size:16px;
+}
+
+}
